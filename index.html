@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="login.css">
+    <title>Login-Page</title>
+</head>
+<body>
+    <div id="container">
+        <!-- Login -->
+         <div id="login">
+            <h1>Login Page</h1>
+            <input type="text" id="user_name" placeholder="User Name" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button id="loginBtn">Login</button>
+            <div class="links">
+                <a href="" id="forget1">Forgot Password</a>
+                <a href="" id="new1">Create account</a>
+
+            </div>
+         </div>
+         <!--Forgot password-->
+         <div id="forget" class="hidden">
+            <h1>Forget Your password</h1>
+            <input type="text" id="user" placeholder="User Name" required>
+            <input type="password" id="pass" placeholder="pass" required>
+            <button id="resetBtn">Reset</button>
+            <div class="links">
+                <a href="" id="new2">Create account</a>
+            </div>
+         </div>
+
+         <!--New account-->
+         <div id="create" class="hidden">
+            <h1>Create New account</h1>
+            <input type="text" id="usern" placeholder="User Name" required>
+            <input type="password" id="passw" placeholder="pass" required>
+            <input type="tel" id="num" placeholder="Phone Number" required>
+            <input type="text" id="age" placeholder="age" pattern="=[0,9]{11}">
+
+
+            <button id="createBtn">Create</button>
+            <div class="links">
+                <a href="" id="log">Login</a>
+                <a href="" id="new3">Create account</a>
+
+            </div>
+         </div>
+
+
+    </div>
+   
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>
